@@ -4,8 +4,8 @@ This repo collects hand drawn Alfaerie SVGs (some custom pieces are made by me, 
 
 Repository Structure
 
-• /originals/ - Custom fairy chess pieces drawn from scratch or remix with compound.
-• /recreations/ - Hand drawn or remixed SVG recreations and extensions based on existing Alfaerie designs.
+• /originals/  Custom fairy chess pieces drawn from scratch or remix with compound.
+• /recreations/  Hand drawn or remixed SVG recreations and extensions based on existing Alfaerie designs.
 
 SVG Standards
 
