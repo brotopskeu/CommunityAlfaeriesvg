@@ -1,4 +1,4 @@
-Copyright and Licensing
+# Copyright and Licensing
 
 This repository separates custom original fairy chess pieces from recreations and remixes derived from existing Alfaerie artwork.
 
