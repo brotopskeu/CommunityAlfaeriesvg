@@ -10,7 +10,7 @@ This repository separates custom original fairy chess pieces from recreations an
 
 • Details: Pieces in this directory are original designs drawn from scratch or original compound combinations created for this project. You are free to share and adapt them under the terms of CC BY-SA 4.0 with attribution.
 
-/Recreations/ (Alfaerie Recreations and Extensions)
+/Recreation/ (Alfaerie Recreations and Extensions)
 
 • Original Authors: David Howe (Alfaerie), Eric Bentzen (Chess Alpha), H. G. Muller, and Greg Strong
 
